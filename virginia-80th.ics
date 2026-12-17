@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Wilson Family//Virginia 80th//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:virginia-wilson-80th-20270626@wilsonfamily
+DTSTAMP:20261217T160000Z
+DTSTART:20270626T190000Z
+DTEND:20270626T220000Z
+SUMMARY:Virginia L. Wilson's 80th Birthday Celebration
+LOCATION:Lakeview District\, Birmingham\, AL
+DESCRIPTION:A Derby-inspired luncheon. Formal invitation with venue details to follow.
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Virginia's 80th Birthday Celebration is tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
